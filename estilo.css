@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+main.futebool-conteiner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.futebol-cartao {
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 20px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.futebol-cartao img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+  transition: transform 0.4s ease;
+}
+
+.futebol-cartao img:hover {
+  transform: scale(1.05);
+}
+
+.futebol-cartao h4,
+.futebol-cartao h5 {
+  margin-bottom: 5px;
+  color: #0077cc;
+}
+
+.futebol-cartao p {
+  margin-top: 10px;
+  color: #333;
+}
